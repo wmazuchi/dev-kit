@@ -8,6 +8,8 @@ A personal Claude Code setup, packaged as a plugin marketplace and aligned with 
 |---|---|---|
 | Curated skills: `brainstorming`, `test-driven-development`, `systematic-debugging`, `requesting-code-review` | Vendored from obra/superpowers ([UPSTREAM.md](plugins/dev-kit/UPSTREAM.md)) | Working method, adopted selectively per the Compass radar |
 | `ui-review` skill | This repository | Senior-designer review of a running UI (phone and desktop), ranked fixes, then improvements in the project's own stack |
+| `pr-review` skill | This repository | Reviews a teammate's pull request (Azure DevOps or GitHub) against its spec, with focused lenses: cache and realtime, auth and session, personal data in logs, integrations, dashboards, database |
+| Library review skills: `tanstack-query-best-practices`, `tanstack-integration-best-practices`, `supabase-postgres-best-practices`, `vercel-react-best-practices` | Vendored from supabase, vercel-labs and DeckardGer agent-skills ([UPSTREAM.md](plugins/dev-kit/UPSTREAM.md)) | Library rules that `pr-review` loads when the changed files need them |
 | `doctor`, `update` skills | This repository | Diagnose and update the setup |
 | Session rules ([workflow.md](plugins/dev-kit/rules/workflow.md)) | This repository | Compass-aligned rules injected at every session start |
 | context7 | claude-plugins-official | Version-specific library docs |
@@ -22,7 +24,7 @@ Installed alongside the plugin, not bundled in it:
 - **Trivy:** dependency vulnerability scanning.
 - **LSP plugins:** only for language servers present on the machine.
 
-Why each component was chosen, and what was rejected, is recorded in [ADR 0001](docs/architecture/decisions/0001-component-selection.md) and [ADR 0002](docs/architecture/decisions/0002-ui-design-skills.md).
+Why each component was chosen, and what was rejected, is recorded in [ADR 0001](docs/architecture/decisions/0001-component-selection.md), [ADR 0002](docs/architecture/decisions/0002-ui-design-skills.md) and [ADR 0003](docs/architecture/decisions/0003-pr-review-skills.md).
 
 ## Install (Claude does it for you)
 

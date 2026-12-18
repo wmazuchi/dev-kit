@@ -7,7 +7,7 @@
     {
       "name": "dev-kit",
       "source": "./plugins/dev-kit",
-      "description": "Curated Superpowers skills and a UI review skill, plus Context7, GitHub, Playwright, Security Guidance and Frontend Design, with Compass-aligned session rules."
+      "description": "Curated Superpowers skills, UI review and pull request review skills with vendored TanStack Query, Postgres and React rules, plus Context7, GitHub, Playwright, Security Guidance and Frontend Design, with Compass-aligned session rules."
     }
   ]
 }
